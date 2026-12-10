@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chocolatey package for Supernova Search. The version is filled in when the package is built. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>supernova-search</id>
+    <version>$version$</version>
+    <title>Supernova Search</title>
+    <authors>Rad Software Team</authors>
+    <owners>radst</owners>
+    <projectUrl>https://radst.net</projectUrl>
+    <packageSourceUrl>https://github.com/rst-plus/supernova-search-packages</packageSourceUrl>
+    <bugTrackerUrl>https://github.com/rst-plus/supernova-search-packages/issues</bugTrackerUrl>
+    <docsUrl>https://radst.net</docsUrl>
+    <iconUrl>https://radst.net/download/supernova-search.png</iconUrl>
+    <licenseUrl>https://radst.net/download/supernova-search-license.txt</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Find any file or folder on your Windows PC instantly, as you type.</summary>
+    <description>Supernova Search is a fast, lightweight file search tool for Windows. Type a few letters and every matching file and folder on all your drives appears immediately.
+
+It reads the NTFS Master File Table directly, so even millions of files are indexed within seconds, and follows the NTFS change journal so new, renamed and deleted files show up right away. It runs in the system tray and opens with a keyboard shortcut.
+
+Features:
+
+- Filters for file type, size, date modified, created and opened, plus name length, folder depth, attributes, picture size and music or video tags
+- Search inside file contents
+- Duplicate file finder (byte by byte), every copy of one file, empty folders, folder sizes
+- Quick-search popup with a global hotkey
+- Explorer right-click integration and a command-line client (`es`)
+- Light and dark themes, nine interface languages
+
+Freeware: free for personal and business use, no ads, no tracking.</description>
+    <tags>file-search search instant-search everything ntfs mft duplicate-finder desktop-search freeware</tags>
+    <copyright>Copyright (c) 2026 Rad Software Team</copyright>
+    <releaseNotes>First public release.</releaseNotes>
+    <dependencies>
+      <dependency id="dotnet-8.0-desktopruntime" version="8.0.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
